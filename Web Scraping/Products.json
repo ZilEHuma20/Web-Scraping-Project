@@ -1,0 +1,20 @@
+[
+    {
+        "name": "Amazon Kindle",
+        "price": "$103.99",
+        "description": "6\" screen, wifi",
+        "reviews": "3reviews"
+    },
+    {
+        "name": "Lenovo Legion...",
+        "price": "$1149",
+        "description": "Lenovo Legion Y520-15IKBM, 15.6\" FHD IPS, Core i7-7700HQ, 8GB, 128GB SSD + 1TB, GeForce GTX 1060 Max-Q 6GB, DOS",
+        "reviews": "11reviews"
+    },
+    {
+        "name": "Dell Latitude...",
+        "price": "$1271.06",
+        "description": "Dell Latitude 5480, 14\" FHD, Core i7-7600U, 8GB, 1TB, GeForce GT930MX, Windows 10 Pro",
+        "reviews": "13reviews"
+    }
+]
